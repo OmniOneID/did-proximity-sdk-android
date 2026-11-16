@@ -21,11 +21,11 @@ Android MdocTrust API
 - Subject: MdocTrust
 - Writer: 김은정
 - Date: 2026-11-16
-- Version: v1.0.0
+- Version: v3.0.0
 
 | Version | Date       | History   |
 | ------- | ---------- | --------- |
-| v1.0.0  | 2026-11-16 | 초기 작성 |
+| v3.0.0  | 2026-11-16 | 초기 작성 |
 
 <div style="page-break-after: always;"></div>
 
@@ -51,7 +51,7 @@ Android MdocTrust API
 | 항목     | 값 |
 | -------- | -- |
 | Class    | `org.omnione.did.proximity.sdk.core.message.IssuerAuthVerifier` |
-| Import   | `implementation files('libs/proximity-reader-1.0.0.aar')` |
+| Import   | `implementation files('libs/proximity-reader-3.0.0.aar')` |
 | 입력     | [ProximityResponse](MdocReaderAPI_ko.md#1-proximityresponse) 의 `Document.issuerAuth` |
 | 관련     | MSO digest · 유효기간 검사는 [MsoCheck](DataModel_ko.md#11-msocheck), `DeviceAuth` 는 [DeviceAuthResult](DataModel_ko.md#10-deviceauthresult) |
 

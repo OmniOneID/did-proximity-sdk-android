@@ -21,11 +21,11 @@ Android MdocDevice API
 - Subject: MdocDeviceAPI
 - Writer: 김은정
 - Date: 2026-11-16
-- Version: v1.0.0
+- Version: v3.0.0
 
 | Version | Date       | History   |
 | ------- | ---------- | --------- |
-| v1.0.0  | 2026-11-16 | 초기 작성 |
+| v3.0.0  | 2026-11-16 | 초기 작성 |
 
 <div style="page-break-after: always;"></div>
 
@@ -70,7 +70,7 @@ Android MdocDevice API
 | 항목     | 값 |
 | -------- | -- |
 | Package  | `org.omnione.did.proximity.sdk.holder`, `org.omnione.did.proximity.sdk.holder.nfc` |
-| Import   | `implementation files('libs/proximity-holder-1.0.0.aar')` (fused aar 에 `proximity-core` 포함) |
+| Import   | `implementation files('libs/proximity-holder-3.0.0.aar')` (fused aar 에 `proximity-core` 포함) |
 | Min SDK  | 26 |
 | 공통 타입 | [DataModel](DataModel_ko.md), 오류는 [MdocProximityError](MdocProximityError.md) |
 

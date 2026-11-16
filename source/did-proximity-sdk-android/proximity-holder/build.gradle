@@ -3,7 +3,7 @@ plugins {
 }
 
 group = 'org.omnione.did'
-version = '1.0.0'
+version = '3.0.0'
 
 android {
     namespace 'org.omnione.did.proximity.sdk.holder'

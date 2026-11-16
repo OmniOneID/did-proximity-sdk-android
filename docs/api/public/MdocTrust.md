@@ -21,11 +21,11 @@ Android MdocTrust API
 - Subject: MdocTrust
 - Writer: Eunjeong Kim
 - Date: 2026-11-16
-- Version: v1.0.0
+- Version: v3.0.0
 
 | Version | Date       | History |
 | ------- | ---------- | ------- |
-| v1.0.0  | 2026-11-16 | Initial |
+| v3.0.0  | 2026-11-16 | Initial |
 
 <div style="page-break-after: always;"></div>
 
@@ -52,7 +52,7 @@ ISO/IEC 18013-5 9.1.2). The verification key is not carried in the response: `is
 | Item     | Value |
 | -------- | ----- |
 | Class    | `org.omnione.did.proximity.sdk.core.message.IssuerAuthVerifier` |
-| Import   | `implementation files('libs/proximity-reader-1.0.0.aar')` |
+| Import   | `implementation files('libs/proximity-reader-3.0.0.aar')` |
 | Input    | `Document.issuerAuth` from [ProximityResponse](MdocReaderAPI.md#1-proximityresponse) |
 | Related  | MSO digest and validity checks are in [MsoCheck](DataModel.md#11-msocheck); `DeviceAuth` in [DeviceAuthResult](DataModel.md#10-deviceauthresult) |
 

@@ -21,11 +21,11 @@ Android MdocDevice API
 - Subject: MdocDeviceAPI
 - Writer: Eunjeong Kim
 - Date: 2026-11-16
-- Version: v1.0.0
+- Version: v3.0.0
 
 | Version | Date       | History |
 | ------- | ---------- | ------- |
-| v1.0.0  | 2026-11-16 | Initial |
+| v3.0.0  | 2026-11-16 | Initial |
 
 <div style="page-break-after: always;"></div>
 
@@ -70,7 +70,7 @@ reader in proximity, as specified by ISO/IEC 18013-5.
 | Item     | Value |
 | -------- | ----- |
 | Package  | `org.omnione.did.proximity.sdk.holder`, `org.omnione.did.proximity.sdk.holder.nfc` |
-| Import   | `implementation files('libs/proximity-holder-1.0.0.aar')` (the fused aar also contains `proximity-core`) |
+| Import   | `implementation files('libs/proximity-holder-3.0.0.aar')` (the fused aar also contains `proximity-core`) |
 | Min SDK  | 26 |
 | Shared types | [DataModel](DataModel.md), errors in [MdocProximityError](MdocProximityError.md) |
 

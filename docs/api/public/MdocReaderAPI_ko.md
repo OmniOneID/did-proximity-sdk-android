@@ -21,11 +21,11 @@ Android MdocReader API
 - Subject: MdocReaderAPI
 - Writer: 김은정
 - Date: 2026-11-16
-- Version: v1.0.0
+- Version: v3.0.0
 
 | Version | Date       | History   |
 | ------- | ---------- | --------- |
-| v1.0.0  | 2026-11-16 | 초기 작성 |
+| v3.0.0  | 2026-11-16 | 초기 작성 |
 
 <div style="page-break-after: always;"></div>
 
@@ -78,7 +78,7 @@ Android MdocReader API
 | 항목     | 값 |
 | -------- | -- |
 | Package  | `org.omnione.did.proximity.sdk.reader`, `org.omnione.did.proximity.sdk.reader.nfc`, `org.omnione.did.proximity.sdk.core.transport.wifiaware` |
-| Import   | `implementation files('libs/proximity-reader-1.0.0.aar')` (fused aar 에 `proximity-core` 포함) |
+| Import   | `implementation files('libs/proximity-reader-3.0.0.aar')` (fused aar 에 `proximity-core` 포함) |
 | Min SDK  | 26 (Wi-Fi Aware 는 [MIN_SDK](#63-wifiawaresupportmin_sdk) 이상) |
 | 공통 타입 | [DataModel](DataModel_ko.md), 발급자 서명 확인은 [MdocTrust](MdocTrust_ko.md), 오류는 [MdocProximityError](MdocProximityError.md) |
 

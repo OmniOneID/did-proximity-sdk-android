@@ -21,11 +21,11 @@ Android MdocProximityError
 - Topic: MdocProximityError
 - Author: Eunjeong Kim
 - Date: 2026-11-16
-- Version: v1.0.0
+- Version: v3.0.0
 
 | Version | Date       | Changes |
 | ------- | ---------- | ------- |
-| v1.0.0  | 2026-11-16 | Initial |
+| v3.0.0  | 2026-11-16 | Initial |
 
 <div style="page-break-after: always;"></div>
 

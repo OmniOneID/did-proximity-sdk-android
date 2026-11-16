@@ -21,11 +21,11 @@ Android MdocReader API
 - Subject: MdocReaderAPI
 - Writer: Eunjeong Kim
 - Date: 2026-11-16
-- Version: v1.0.0
+- Version: v3.0.0
 
 | Version | Date       | History |
 | ------- | ---------- | ------- |
-| v1.0.0  | 2026-11-16 | Initial |
+| v3.0.0  | 2026-11-16 | Initial |
 
 <div style="page-break-after: always;"></div>
 
@@ -78,7 +78,7 @@ an mdoc from a holder in proximity, as specified by ISO/IEC 18013-5.
 | Item     | Value |
 | -------- | ----- |
 | Package  | `org.omnione.did.proximity.sdk.reader`, `org.omnione.did.proximity.sdk.reader.nfc`, `org.omnione.did.proximity.sdk.core.transport.wifiaware` |
-| Import   | `implementation files('libs/proximity-reader-1.0.0.aar')` (the fused aar also contains `proximity-core`) |
+| Import   | `implementation files('libs/proximity-reader-3.0.0.aar')` (the fused aar also contains `proximity-core`) |
 | Min SDK  | 26 (Wi-Fi Aware needs [MIN_SDK](#63-wifiawaresupportmin_sdk)) |
 | Shared types | [DataModel](DataModel.md), issuer signature check in [MdocTrust](MdocTrust.md), errors in [MdocProximityError](MdocProximityError.md) |
 
